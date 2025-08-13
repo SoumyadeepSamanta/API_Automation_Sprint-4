@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite, 3 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-API_Test_Suite" class="navigator-link">
+              <span class="suite-name border-failed">API Test Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-API_Test_Suite" class="navigator-link ">
+                    <span>D:\RestAssured\Sprint_4\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-API_Test_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-API_Test_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-API_Test_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-API_Test_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-API_Test_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-API_Test_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">15 methods, 3 failed,   12 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-API_Test_Suite" class="hide-methods failed suite-API_Test_Suite"> (hide)</a> <!-- hide-methods failed suite-API_Test_Suite -->
+                      <a href="#" panel-name="suite-API_Test_Suite" class="show-methods failed suite-API_Test_Suite"> (show)</a> <!-- show-methods failed suite-API_Test_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-API_Test_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.Login" class="method navigator-link" hash-for-method="loginTest(user2, pass123)">loginTest(user2, pass123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.Login" class="method navigator-link" hash-for-method="loginTest(user1, pass456)">loginTest(user1, pass456)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.ViewRoomType" class="method navigator-link" hash-for-method="viewRoomByType(user1, pass123, Triple)">viewRoomByType(user1, pass123, Triple)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-API_Test_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-API_Test_Suite" class="hide-methods passed suite-API_Test_Suite"> (hide)</a> <!-- hide-methods passed suite-API_Test_Suite -->
+                      <a href="#" panel-name="suite-API_Test_Suite" class="show-methods passed suite-API_Test_Suite"> (show)</a> <!-- show-methods passed suite-API_Test_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-API_Test_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.AddRoom" class="method navigator-link" hash-for-method="addRoom(11, 1001a, SINGLE, AVAILABLE, 20000.0)">addRoom(11, 1001a, SINGLE, AVAILABLE, 20000.0)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.DeleteRoom" class="method navigator-link" hash-for-method="deleteRoom(101)">deleteRoom(101)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.DeleteRoom" class="method navigator-link" hash-for-method="deleteRoom(99)">deleteRoom(99)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.GetToken" class="method navigator-link" hash-for-method="getToken(user1, pass123)">getToken(user1, pass123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.Login" class="method navigator-link" hash-for-method="loginTest(user1, pass123)">loginTest(user1, pass123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.UpdatePrice" class="method navigator-link" hash-for-method="updatePrice(101, 15000.0)">updatePrice(101, 15000.0)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.UpdatePrice" class="method navigator-link" hash-for-method="updatePrice(999, 2030.5)">updatePrice(999, 2030.5)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.ViewRoomById" class="method navigator-link" hash-for-method="viewRoomById(109)">viewRoomById(109)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.ViewRoomById" class="method navigator-link" hash-for-method="viewRoomById(101)">viewRoomById(101)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.ViewRoomById" class="method navigator-link" hash-for-method="viewRoomById(11)">viewRoomById(11)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.ViewRoomType" class="method navigator-link" hash-for-method="viewRoomByType(user1, pass123, SINGLE)">viewRoomByType(user1, pass123, SINGLE)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-API_Test_Suite" title="tests.ViewRooms" class="method navigator-link" hash-for-method="viewRooms(user1, pass123)">viewRooms(user1, pass123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-API_Test_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-API_Test_Suite" class="panel API_Test_Suite">
+          <div class="suite-API_Test_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.Login</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginTest(user2, pass123)">
+                  </a> <!-- loginTest(user2, pass123) -->
+                  <span class="method-name">loginTest</span>
+                  <span class="parameters">(user2,pass123)</span>
+                  <div class="stack-trace">java.lang.AssertionError: The auth_code should be present in the response but was null. expected object to not be null
+	at tests.Login.loginTest(Login.java:39)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginTest(user1, pass456)">
+                  </a> <!-- loginTest(user1, pass456) -->
+                  <span class="method-name">loginTest</span>
+                  <span class="parameters">(user1,pass456)</span>
+                  <div class="stack-trace">java.lang.AssertionError: The auth_code should be present in the response but was null. expected object to not be null
+	at tests.Login.loginTest(Login.java:39)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 27 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Test_Suite-class-failed -->
+          <div class="suite-API_Test_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">tests.ViewRoomType</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewRoomByType(user1, pass123, Triple)">
+                  </a> <!-- viewRoomByType(user1, pass123, Triple) -->
+                  <span class="method-name">viewRoomByType</span>
+                  <span class="parameters">(user1,pass123,Triple)</span>
+                  <div class="stack-trace">java.lang.AssertionError: No rooms returned from API expected [false] but found [true]
+	at tests.ViewRoomType.viewRoomByType(ViewRoomType.java:33)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Test_Suite-class-failed -->
+          <div class="suite-API_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.Login</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginTest(user1, pass123)">
+                  </a> <!-- loginTest(user1, pass123) -->
+                  <span class="method-name">loginTest</span>
+                  <span class="parameters">(user1,pass123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Test_Suite-class-passed -->
+          <div class="suite-API_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.AddRoom</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addRoom(11, 1001a, SINGLE, AVAILABLE, 20000.0)">
+                  </a> <!-- addRoom(11, 1001a, SINGLE, AVAILABLE, 20000.0) -->
+                  <span class="method-name">addRoom</span>
+                  <span class="parameters">(11,1001a,SINGLE,AVAILABLE,20000.0)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Test_Suite-class-passed -->
+          <div class="suite-API_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.GetToken</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="getToken(user1, pass123)">
+                  </a> <!-- getToken(user1, pass123) -->
+                  <span class="method-name">getToken</span>
+                  <span class="parameters">(user1,pass123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Test_Suite-class-passed -->
+          <div class="suite-API_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.ViewRoomType</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewRoomByType(user1, pass123, SINGLE)">
+                  </a> <!-- viewRoomByType(user1, pass123, SINGLE) -->
+                  <span class="method-name">viewRoomByType</span>
+                  <span class="parameters">(user1,pass123,SINGLE)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Test_Suite-class-passed -->
+          <div class="suite-API_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.UpdatePrice</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="updatePrice(101, 15000.0)">
+                  </a> <!-- updatePrice(101, 15000.0) -->
+                  <span class="method-name">updatePrice</span>
+                  <span class="parameters">(101,15000.0)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="updatePrice(999, 2030.5)">
+                  </a> <!-- updatePrice(999, 2030.5) -->
+                  <span class="method-name">updatePrice</span>
+                  <span class="parameters">(999,2030.5)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Test_Suite-class-passed -->
+          <div class="suite-API_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.DeleteRoom</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteRoom(101)">
+                  </a> <!-- deleteRoom(101) -->
+                  <span class="method-name">deleteRoom</span>
+                  <span class="parameters">(101)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteRoom(99)">
+                  </a> <!-- deleteRoom(99) -->
+                  <span class="method-name">deleteRoom</span>
+                  <span class="parameters">(99)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Test_Suite-class-passed -->
+          <div class="suite-API_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.ViewRoomById</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewRoomById(109)">
+                  </a> <!-- viewRoomById(109) -->
+                  <span class="method-name">viewRoomById</span>
+                  <span class="parameters">(109)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewRoomById(101)">
+                  </a> <!-- viewRoomById(101) -->
+                  <span class="method-name">viewRoomById</span>
+                  <span class="parameters">(101)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewRoomById(11)">
+                  </a> <!-- viewRoomById(11) -->
+                  <span class="method-name">viewRoomById</span>
+                  <span class="parameters">(11)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Test_Suite-class-passed -->
+          <div class="suite-API_Test_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">tests.ViewRooms</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="viewRooms(user1, pass123)">
+                  </a> <!-- viewRooms(user1, pass123) -->
+                  <span class="method-name">viewRooms</span>
+                  <span class="parameters">(user1,pass123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-API_Test_Suite-class-passed -->
+        </div> <!-- panel API_Test_Suite -->
+        <div panel-name="test-xml-API_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">D:\RestAssured\Sprint_4\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;API Test Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;utils.TestListener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;ViewRoomType API Test&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;tests.Login&quot;/&gt;
+      &lt;class name=&quot;tests.GetToken&quot;/&gt;
+      &lt;class name=&quot;tests.ViewRooms&quot;/&gt;
+      &lt;class name=&quot;tests.ViewRoomById&quot;/&gt;
+      &lt;class name=&quot;tests.ViewRoomType&quot;/&gt;
+      &lt;class name=&quot;tests.AddRoom&quot;/&gt;
+      &lt;class name=&quot;tests.UpdatePrice&quot;/&gt;
+      &lt;class name=&quot;tests.DeleteRoom&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- ViewRoomType API Test --&gt;
+&lt;/suite&gt; &lt;!-- API Test Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-API_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for API Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">ViewRoomType API Test (8 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-API_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for API Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-API_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for API Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_API_Test_Suite');
+function tableData_API_Test_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(15);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'loginTest')
+data.setCell(0, 2, 'tests.Login')
+data.setCell(0, 3, 1684);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'viewRooms')
+data.setCell(1, 2, 'tests.ViewRooms')
+data.setCell(1, 3, 707);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'updatePrice')
+data.setCell(2, 2, 'tests.UpdatePrice')
+data.setCell(2, 3, 569);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'deleteRoom')
+data.setCell(3, 2, 'tests.DeleteRoom')
+data.setCell(3, 3, 566);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'viewRoomByType')
+data.setCell(4, 2, 'tests.ViewRoomType')
+data.setCell(4, 3, 565);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'viewRoomById')
+data.setCell(5, 2, 'tests.ViewRoomById')
+data.setCell(5, 3, 553);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'deleteRoom')
+data.setCell(6, 2, 'tests.DeleteRoom')
+data.setCell(6, 3, 549);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'viewRoomById')
+data.setCell(7, 2, 'tests.ViewRoomById')
+data.setCell(7, 3, 548);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'updatePrice')
+data.setCell(8, 2, 'tests.UpdatePrice')
+data.setCell(8, 3, 533);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'addRoom')
+data.setCell(9, 2, 'tests.AddRoom')
+data.setCell(9, 3, 514);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'viewRoomById')
+data.setCell(10, 2, 'tests.ViewRoomById')
+data.setCell(10, 3, 498);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'viewRoomByType')
+data.setCell(11, 2, 'tests.ViewRoomType')
+data.setCell(11, 3, 490);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'getToken')
+data.setCell(12, 2, 'tests.GetToken')
+data.setCell(12, 3, 400);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'loginTest')
+data.setCell(13, 2, 'tests.Login')
+data.setCell(13, 3, 247);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'loginTest')
+data.setCell(14, 2, 'tests.Login')
+data.setCell(14, 3, 156);
+window.suiteTableData['API_Test_Suite']= { tableData: data, tableDiv: 'times-div-API_Test_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 8 seconds</span>
+              <div id="times-div-API_Test_Suite">
+              </div> <!-- times-div-API_Test_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-API_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for API Test Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-API_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-API_Test_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.Login</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">loginTest(user1, pass123)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">loginTest(user1, pass456)</span>
+                <span class="method-start">1688 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">loginTest(user2, pass123)</span>
+                <span class="method-start">1937 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.GetToken</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">getToken(user1, pass123)</span>
+                <span class="method-start">2095 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.ViewRooms</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">viewRooms(user1, pass123)</span>
+                <span class="method-start">2496 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.ViewRoomById</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">viewRoomById(101)</span>
+                <span class="method-start">3204 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">viewRoomById(109)</span>
+                <span class="method-start">3753 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">viewRoomById(11)</span>
+                <span class="method-start">4307 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.ViewRoomType</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">viewRoomByType(user1, pass123, SINGLE)</span>
+                <span class="method-start">4808 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">viewRoomByType(user1, pass123, Triple)</span>
+                <span class="method-start">5373 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.AddRoom</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">addRoom(11, 1001a, SINGLE, AVAILABLE, 20000.0)</span>
+                <span class="method-start">5866 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.UpdatePrice</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">updatePrice(101, 15000.0)</span>
+                <span class="method-start">6381 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">updatePrice(999, 2030.5)</span>
+                <span class="method-start">6915 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">tests.DeleteRoom</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">deleteRoom(101)</span>
+                <span class="method-start">7486 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">deleteRoom(99)</span>
+                <span class="method-start">8036 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
